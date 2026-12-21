@@ -30,10 +30,10 @@ The website provides information about my profile, projects, social media links,
 - Live Website Hosting
 
 ## Live Website
-YOUR_AWS_LIVE_WEBSITE_URL
+http://my-portfolio-2026-demo-s2.s3-website.ap-south-1.amazonaws.com/website-files/index.html
 
 ## GitHub Repository
-YOUR_GITHUB_REPOSITORY_URL
+https://github.com/shivamgujjar244241-prog/aws-portfolio-Update-Version.git
 
 ## Project Screenshots
 Add your website screenshots here.
